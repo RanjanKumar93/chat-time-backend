@@ -47,3 +47,7 @@ export GROQ_API_KEY="gsk_your_actual_key_here"
 2. Allow Maven dependencies to synchronize cleanly.
 3. Run the primary entrypoint: `com.ranjan.eatime.EatimeApplication`.
 4. The server will bind to port `8080`.
+
+**JVM Set UTC Time**
+
+```-Duser.timezone=UTC```
