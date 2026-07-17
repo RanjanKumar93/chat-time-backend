@@ -1,0 +1,63 @@
+# ==========================================================================
+# 1. CORE APPLICATION PLATFORM SPECIFICATIONS
+# ==========================================================================
+spring:
+  application:
+    name: chatime
+
+  # ==========================================================================
+  # 2. AI ENGINE MAIN MODEL ROUTING & FEATURE GATING
+  # ==========================================================================
+  ai:
+    model:
+      chat: openai
+      embedding: openai
+      # Strictly disables all extra OpenAI auto-configurations to stop credential validation errors
+      audio:
+        speech: none
+        transcription: none
+      image: none
+      moderation: none
+
+    # ==========================================================================
+    # 3. AI PROVIDER DELEGATION CONFIGURATION
+    # ==========================================================================
+    openai:
+      # Chat Engine: Custom-routed to Groq Infrastructure
+      chat:
+        base-url: https://api.groq.com/openai/v1
+        api-key: ${GROQ_API_KEY}
+        model: llama-3.1-8b-instant
+
+      # Embedding Engine: Custom-routed to your local Docker Model Runner (llama.cpp)
+      embedding:
+        base-url: http://localhost:12434/engines/llama.cpp/v1
+        api-key: local-docker-runner
+        model: "embeddinggemma:300M-Q8_0"
+        metadata-mode: none
+
+
+  # ==========================================================================
+  # 4. DATA INFRASTRUCTURE & ORM MATRIX
+  # ==========================================================================
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chatime
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  # ==========================================================================
+  # 5. SEMANTIC REPOSITORY CONFIGURATION (pgvector)
+  # ==========================================================================
+  vectorstore:
+    pgvector:
+      initialize-schema: true
+      index-type: HNSW
+      distance-type: COSINE_DISTANCE
+      dimensions: 768  # Crucial: Explicitly matches embeddinggemma's vector size
+      max-document-batch-size: 10000
+
+server:
+  port: 8080
