@@ -1,4 +1,4 @@
-package com.ranjan.eatime.model;
+package com.ranjan.docuquery.model;
 
 public enum Tone {
     PROFESSIONAL,

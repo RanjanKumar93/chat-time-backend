@@ -1,4 +1,4 @@
-package com.ranjan.eatime.config;
+package com.ranjan.docuquery.config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;

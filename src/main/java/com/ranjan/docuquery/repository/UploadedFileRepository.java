@@ -1,8 +1,9 @@
-package com.ranjan.eatime.repository;
+package com.ranjan.docuquery.repository;
 
-import com.ranjan.eatime.entity.UploadedFile;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
+
+import com.ranjan.docuquery.entity.UploadedFile;
 
 @Repository
 public interface UploadedFileRepository extends JpaRepository<UploadedFile, String> {

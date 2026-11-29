@@ -1,8 +1,5 @@
-package com.ranjan.eatime.service;
+package com.ranjan.docuquery.service;
 
-import com.ranjan.eatime.entity.UploadedFile;
-import com.ranjan.eatime.repository.UploadedFileRepository;
-import com.ranjan.eatime.util.DocumentUtils;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.ai.chat.model.ChatModel;
@@ -12,6 +9,10 @@ import org.springframework.ai.vectorstore.filter.Filter;
 import org.springframework.core.io.Resource;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+
+import com.ranjan.docuquery.entity.UploadedFile;
+import com.ranjan.docuquery.repository.UploadedFileRepository;
+import com.ranjan.docuquery.util.DocumentUtils;
 
 import java.time.LocalDateTime;
 import java.util.List;

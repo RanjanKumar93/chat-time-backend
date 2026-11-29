@@ -1,9 +1,5 @@
-package com.ranjan.eatime.controller;
+package com.ranjan.docuquery.controller;
 
-import com.ranjan.eatime.dto.ConversationHistoryDto;
-import com.ranjan.eatime.dto.ConversationResponse;
-import com.ranjan.eatime.dto.ConversationTitleDto;
-import com.ranjan.eatime.service.ChatService;
 import lombok.RequiredArgsConstructor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -11,6 +7,12 @@ import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.util.StringUtils;
 import org.springframework.web.bind.annotation.*;
+
+import com.ranjan.docuquery.dto.ConversationHistoryDto;
+import com.ranjan.docuquery.dto.ConversationResponse;
+import com.ranjan.docuquery.dto.ConversationTitleDto;
+import com.ranjan.docuquery.service.ChatService;
+
 import reactor.core.publisher.Flux;
 
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.ranjan.eatime.dto;
+package com.ranjan.docuquery.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

@@ -1,4 +1,4 @@
-package com.ranjan.eatime.util;
+package com.ranjan.docuquery.util;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

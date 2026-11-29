@@ -1,4 +1,4 @@
-package com.ranjan.eatime.service.ai;
+package com.ranjan.docuquery.service.ai;
 
 import org.springframework.ai.chat.messages.Message;
 import reactor.core.publisher.Flux;

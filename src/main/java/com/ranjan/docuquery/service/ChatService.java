@@ -1,8 +1,5 @@
-package com.ranjan.eatime.service;
+package com.ranjan.docuquery.service;
 
-import com.ranjan.eatime.dto.ConversationHistoryDto;
-import com.ranjan.eatime.dto.ConversationTitleDto;
-import com.ranjan.eatime.service.ai.AiChatEngine;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.ai.chat.memory.ChatMemoryRepository;
@@ -11,6 +8,11 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.util.CollectionUtils;
 import org.springframework.util.StringUtils;
+
+import com.ranjan.docuquery.dto.ConversationHistoryDto;
+import com.ranjan.docuquery.dto.ConversationTitleDto;
+import com.ranjan.docuquery.service.ai.AiChatEngine;
+
 import reactor.core.publisher.Flux;
 
 import java.util.*;

@@ -1,13 +1,15 @@
-package com.ranjan.eatime.controller;
+package com.ranjan.docuquery.controller;
 
-import com.ranjan.eatime.entity.UploadedFile;
-import com.ranjan.eatime.service.KnowledgeBaseService;
 import lombok.RequiredArgsConstructor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
+
+import com.ranjan.docuquery.entity.UploadedFile;
+import com.ranjan.docuquery.service.KnowledgeBaseService;
+
 import java.util.List;
 import java.util.Map;
 

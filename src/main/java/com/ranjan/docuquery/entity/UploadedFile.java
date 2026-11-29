@@ -1,4 +1,4 @@
-package com.ranjan.eatime.entity;
+package com.ranjan.docuquery.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
